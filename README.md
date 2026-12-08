@@ -1,4 +1,4 @@
-<h1 align="center">I build from the metal up — local-first, low-dependency, one binary each.</h1>
+<h1 align="center">I build from the metal up. local-first, low-dependency, one binary each.</h1>
 
 <p align="center">
   <em>A Bash debugger with no ptrace. An x86-64 disassembler with no capstone. A VPN with no server — and, lately, an edge stack that runs a greenhouse or a chicken coop offline and watches it for drift. Own the layer, run it local, sign into nothing.</em>
