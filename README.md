@@ -19,8 +19,8 @@
 ### 🌐 HiddenGrid — a local-first edge stack
 
 Real controllers on cheap ESP32s, and the hub that ties them together. The safety
-logic lives **in firmware** — a closing coop door stops on an obstacle, on
-overcurrent, on a move timeout — the whole thing runs with **no network**, and every
+logic lives **in firmware** a closing coop door stops on an obstacle, on
+overcurrent, on a move timeout. the whole thing runs with **no network**, and every
 line of logic is tested on a desktop with **no hardware**, then gated by CI.
 
 | Layer | Repo | What it is |
