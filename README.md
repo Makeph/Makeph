@@ -32,7 +32,7 @@ line of logic is tested on a desktop with **no hardware**, then gated by CI.
 Three more repos take the **industrial** thesis further:
 **[industrial-retrofit](https://github.com/Makeph/industrial-retrofit)** speaks real
 Modbus-TCP (pure stdlib) to turn a legacy machine's registers into telemetry, anomalies
-and live OEE — point it at a real PLC;
+and live OEE. point it at a real PLC;
 **[line-twin](https://github.com/Makeph/line-twin)** analyses a line from your *measured*
 cycle times, validates its model against the line's real output, and quantifies the ROI
 of fixing the bottleneck; and
