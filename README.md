@@ -75,7 +75,7 @@ domain.
 | **[honest-backtest](https://github.com/Makeph/honest-backtest)** | Edge-validation harness for CME micro futures & prop firms. It **debunked my own** in-sample "59% pass-rate" as a mirage once tested OOS. |
 | **[prop-ev](https://github.com/Makeph/prop-ev)** | Monte Carlo for prop-firm challenges: *P(pass)* and whether the attempt is **+EV after the fee** (usually not). **[Live calculator →](https://makeph.github.io/prop-ev/)** |
 | **[binance-fapi-ws](https://github.com/Makeph/binance-fapi-ws)** | Small, robust async reader for the Binance USDⓈ-M Futures WebSocket — auto-reconnect, dead-connection detection. |
-| **[trading-bot-ops](https://github.com/Makeph/trading-bot-ops)** | No-Kubernetes 24/7 supervision kit — PowerShell watchdog + templated systemd unit & VPS bootstrap. |
+| **[trading-bot-ops](https://github.com/Makeph/trading-bot-ops)** | No-Kubernetes 24/7 supervision kit. PowerShell watchdog + templated systemd unit & VPS bootstrap. |
 | **[telegram-ctl](https://github.com/Makeph/telegram-ctl)** | Remote-control & alert any Python daemon from a Telegram chat. Zero deps. |
 
 ### 🧭 How I build
