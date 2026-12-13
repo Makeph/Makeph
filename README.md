@@ -55,13 +55,13 @@ crates.io / PyPI so you can `pip install` a compiled binary and go.
 | **[forgewatch](https://github.com/Makeph/forgewatch)** | Local-first CI runner — DAG-scheduled YAML pipelines, content-addressed job cache, live web dashboard. `pip install forgewatch-ci` | Rust |
 | **[gravedigger](https://github.com/Makeph/gravedigger)** | From-scratch x86-64 disassembler + ELF/PE loader + emulator + debugger. No capstone, no objdump, no ptrace. `pip install gravedigger` | Rust |
 | **[ghostwire](https://github.com/Makeph/ghostwire)** | Userspace mesh VPN — Noise-encrypted UDP tunnels, WireGuard-compatible config, zero servers. `pip install ghostwire` | Rust |
-| **[trapdoor](https://github.com/Makeph/trapdoor)** | Interactive step-debugger for Bash — no patched bash, no ptrace, just the `DEBUG` trap and `/dev/tcp`. `pip install trapdoor-sh` | Rust |
-| **[leakhound](https://github.com/Makeph/leakhound)** | Zero-dependency secret scanner — AWS/GitHub/Slack/Stripe keys, PEM, JWTs, entropy heuristics. CI-friendly. `pip install leakhound` | C++ |
-| **[terrier](https://github.com/Makeph/terrier)** | Local-first memory for coding agents — one SQLite FTS5 index over sessions + notes. `pip install terrier-kb` | Python |
-| **[slopkit](https://github.com/Makeph/vibe-tools)** | Three CLIs for coding with AI — `llmcost` (price a prompt), `ctxpack` (pack a repo to context), `slopcheck` (catch hallucinated deps). `pip install slopkit` | Python |
+| **[trapdoor](https://github.com/Makeph/trapdoor)** | Interactive step-debugger for Bash. no patched bash, no ptrace, just the `DEBUG` trap and `/dev/tcp`. `pip install trapdoor-sh` | Rust |
+| **[leakhound](https://github.com/Makeph/leakhound)** | Zero-dependency secret scanner. AWS/GitHub/Slack/Stripe keys, PEM, JWTs, entropy heuristics. CI-friendly. `pip install leakhound` | C++ |
+| **[terrier](https://github.com/Makeph/terrier)** | Local-first memory for coding agents. one SQLite FTS5 index over sessions + notes. `pip install terrier-kb` | Python |
+| **[slopkit](https://github.com/Makeph/vibe-tools)** | Three CLIs for coding with AI. `llmcost` (price a prompt), `ctxpack` (pack a repo to context), `slopcheck` (catch hallucinated deps). `pip install slopkit` | Python |
 | **[dep-xray](https://github.com/Makeph/dep-xray)** | In-browser, zero-dependency npm supply-chain scanner for `package.json`. **[Live demo →](https://makeph.github.io/dep-xray/)** | JS |
-| **[cinderwave](https://github.com/Makeph/cinderwave)** | Open-hardware acid groovebox — RP2040 firmware + a portable, host-testable C++17 DSP core. `pip install cinderwave` | C++ |
-| **[rankforge](https://github.com/Makeph/rankforge)** | Local-first SEO autopilot — keyword research, content briefs, on-page optimization via pluggable LLM engines. `pip install rankforge` | Python |
+| **[cinderwave](https://github.com/Makeph/cinderwave)** | Open-hardware acid groovebox. RP2040 firmware + a portable, host-testable C++17 DSP core. `pip install cinderwave` | C++ |
+| **[rankforge](https://github.com/Makeph/rankforge)** | Local-first SEO autopilot. keyword research, content briefs, on-page optimization via pluggable LLM engines. `pip install rankforge` | Python |
 
 ### 📈 …and a quant loop on the side
 
