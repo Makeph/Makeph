@@ -54,7 +54,7 @@ crates.io / PyPI so you can `pip install` a compiled binary and go.
 |---|---|---|
 | **[forgewatch](https://github.com/Makeph/forgewatch)** | Local-first CI runner — DAG-scheduled YAML pipelines, content-addressed job cache, live web dashboard. `pip install forgewatch-ci` | Rust |
 | **[gravedigger](https://github.com/Makeph/gravedigger)** | From-scratch x86-64 disassembler + ELF/PE loader + emulator + debugger. No capstone, no objdump, no ptrace. `pip install gravedigger` | Rust |
-| **[ghostwire](https://github.com/Makeph/ghostwire)** | Userspace mesh VPN — Noise-encrypted UDP tunnels, WireGuard-compatible config, zero servers. `pip install ghostwire` | Rust |
+| **[ghostwire](https://github.com/Makeph/ghostwire)** | Userspace mesh VPN. Noise-encrypted UDP tunnels, WireGuard-compatible config, zero servers. `pip install ghostwire` | Rust |
 | **[trapdoor](https://github.com/Makeph/trapdoor)** | Interactive step-debugger for Bash. no patched bash, no ptrace, just the `DEBUG` trap and `/dev/tcp`. `pip install trapdoor-sh` | Rust |
 | **[leakhound](https://github.com/Makeph/leakhound)** | Zero-dependency secret scanner. AWS/GitHub/Slack/Stripe keys, PEM, JWTs, entropy heuristics. CI-friendly. `pip install leakhound` | C++ |
 | **[terrier](https://github.com/Makeph/terrier)** | Local-first memory for coding agents. one SQLite FTS5 index over sessions + notes. `pip install terrier-kb` | Python |
