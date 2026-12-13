@@ -25,9 +25,9 @@ line of logic is tested on a desktop with **no hardware**, then gated by CI.
 
 | Layer | Repo | What it is |
 |---|---|---|
-| Control | **[greenhouse](https://github.com/Makeph/greenhouse)** | ESP32/MicroPython greenhouse controller — light, aeration, heat and pulse irrigation with hysteresis; offline-first; a wrap-safe uptime clock so it survives a season unattended. |
+| Control | **[greenhouse](https://github.com/Makeph/greenhouse)** | ESP32/MicroPython greenhouse controller. light, aeration, heat and pulse irrigation with hysteresis; offline-first; a wrap-safe uptime clock so it survives a season unattended. |
 | Control | **[coopilot](https://github.com/Makeph/coopilot)** | Connected chicken-coop controller. an autonomous pop-hole door with real safety interlocks (anti-pinch, overcurrent, timeout, limit switches) as a host-tested state machine. |
-| Hub | **[plexus](https://github.com/Makeph/plexus)** | Ingests the controllers' MQTT into a Gorilla-compressed time-series, watches every stream for drift and stuck sensors, serves one dashboard — stdlib only, no database, no broker service. |
+| Hub | **[plexus](https://github.com/Makeph/plexus)** | Ingests the controllers' MQTT into a Gorilla-compressed time-series, watches every stream for drift and stuck sensors, serves one dashboard. stdlib only, no database, no broker service. |
 
 Three more repos take the **industrial** thesis further:
 **[industrial-retrofit](https://github.com/Makeph/industrial-retrofit)** speaks real
@@ -45,9 +45,9 @@ stores with.
 
 I write tools the way I want to use them: **single binary, few or zero
 dependencies, local-first.** No telemetry, no account, nothing that only works
-while some SaaS is up. When a tool reimplements something from scratch — a
+while some SaaS is up. When a tool reimplements something from scratch. a
 debugger without `ptrace`, a disassembler without a library, a mesh VPN without
-a server — it's because owning the layer beats gluing over it. Most ship to
+a server. it's because owning the layer beats gluing over it. Most ship to
 crates.io / PyPI so you can `pip install` a compiled binary and go.
 
 | Repo | What it is | Lang |
