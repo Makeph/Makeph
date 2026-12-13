@@ -1,7 +1,7 @@
 <h1 align="center">I build from the metal up. local-first, low-dependency, one binary each.</h1>
 
 <p align="center">
-  <em>A Bash debugger with no ptrace. An x86-64 disassembler with no capstone. A VPN with no server — and, lately, an edge stack that runs a greenhouse or a chicken coop offline and watches it for drift. Own the layer, run it local, sign into nothing.</em>
+  <em>A Bash debugger with no ptrace. An x86-64 disassembler with no capstone. A VPN with no server and, lately, an edge stack that runs a greenhouse or a chicken coop offline and watches it for drift. Own the layer, run it local, sign into nothing.</em>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@ line of logic is tested on a desktop with **no hardware**, then gated by CI.
 | Layer | Repo | What it is |
 |---|---|---|
 | Control | **[greenhouse](https://github.com/Makeph/greenhouse)** | ESP32/MicroPython greenhouse controller — light, aeration, heat and pulse irrigation with hysteresis; offline-first; a wrap-safe uptime clock so it survives a season unattended. |
-| Control | **[coopilot](https://github.com/Makeph/coopilot)** | Connected chicken-coop controller — an autonomous pop-hole door with real safety interlocks (anti-pinch, overcurrent, timeout, limit switches) as a host-tested state machine. |
+| Control | **[coopilot](https://github.com/Makeph/coopilot)** | Connected chicken-coop controller. an autonomous pop-hole door with real safety interlocks (anti-pinch, overcurrent, timeout, limit switches) as a host-tested state machine. |
 | Hub | **[plexus](https://github.com/Makeph/plexus)** | Ingests the controllers' MQTT into a Gorilla-compressed time-series, watches every stream for drift and stuck sensors, serves one dashboard — stdlib only, no database, no broker service. |
 
 Three more repos take the **industrial** thesis further:
